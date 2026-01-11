@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GestionareRestaurant.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,30"
+            VerticalOptions="Center">
+
+            <Label
+                Text="Bine ați venit la Gestiune Restaurant!"
+                SemanticProperties.HeadingLevel="Level1"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" 
+                TextColor="#2B3C50"/>
+
+            <Image Source="logo.png" HeightRequest="180" HorizontalOptions="Center" />
+            <Label
+                Text="Sistem mobil de administrare mese și rezervări"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Descriere aplicatie"
+                FontSize="18"
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Verifică Mese Disponibile"
+                SemanticProperties.Hint="Apasă pentru a vedea statusul meselor"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" 
+                BackgroundColor="#512BD4"
+                TextColor="White"
+                CornerRadius="10"/>
+
+            <Label 
+                Text="Realizat de: Cobîrzan Sarah"
+                FontSize="14"
+                HorizontalOptions="Center"
+                FontAttributes="Italic"
+                Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

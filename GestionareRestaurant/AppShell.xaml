@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="GestionareRestaurant.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:GestionareRestaurant"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Gestiune Restaurant">
+
+    <TabBar>
+        <ShellContent
+            Title="Acasă"
+            Icon="restaurant.png"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+
+        <ShellContent
+            Title="Despre"
+            Icon="restaurant.png"
+            ContentTemplate="{DataTemplate local:AboutPage}"
+            Route="AboutPage" />
+
+        <ShellContent
+            Title="Mese Restaurant"
+            Icon="restaurant.png"
+            ContentTemplate="{DataTemplate local:ListEntryPage}"
+            Route="ListEntryPage" />
+    </TabBar>
+
+</Shell>

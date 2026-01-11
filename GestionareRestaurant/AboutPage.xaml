@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GestionareRestaurant.AboutPage"
+             Title="Despre Restaurant">
+
+    <VerticalStackLayout Spacing="20" Padding="30">
+
+        <Label Text="Gestiune Restaurant" 
+               FontSize="28" 
+               FontAttributes="Bold" 
+               HorizontalOptions="Center" 
+               TextColor="#2B3C50" />
+
+        <Image Source="dotnet_bot.png"
+               HeightRequest="120"
+               HorizontalOptions="Center" />
+
+        <VerticalStackLayout Spacing="10">
+            <Label Text="Functionalități principale:" 
+                   FontSize="18" 
+                   FontAttributes="Bold" />
+
+            <Label Text="• Gestionarea Meselor: Vizualizarea stării meselor în timp real (Libere/Ocupate)." 
+                   FontSize="16" />
+
+            <Label Text="• Rezervări: Administrarea listei de rezervări și adăugarea de clienți noi." 
+                   FontSize="16" />
+
+            <Label Text="• Meniu: Vizualizarea și actualizarea preparatelor disponibile în restaurant." 
+                   FontSize="16" />
+        </VerticalStackLayout>
+
+        <Label Text="Versiunea 1.0" 
+               FontSize="12" 
+               HorizontalOptions="Center" 
+               Margin="0,20,0,0"/>
+       
+    </VerticalStackLayout>
+</ContentPage>
